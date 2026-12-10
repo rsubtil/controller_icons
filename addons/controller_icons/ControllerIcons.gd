@@ -376,6 +376,8 @@ func _convert_asset_file_to_tts(path: String) -> String:
 			return "left stick"
 		"r_stick":
 			return "right stick"
+		"touch_pad":
+			return "touch pad"
 		_:
 			return path
 
@@ -657,6 +659,8 @@ func _convert_joypad_button_to_path(button_index: int, controller: int, forced_c
 			path = "joypad/home"
 		JOY_BUTTON_MISC1:
 			path = "joypad/share"
+		JOY_BUTTON_TOUCHPAD:
+			path = "joypad/touch_pad"
 		_:
 			return ""
 	return Mapper._convert_joypad_path(path, controller, _settings.joypad_fallback, forced_controller_icon_style)
